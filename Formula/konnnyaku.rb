@@ -1,8 +1,8 @@
 class Konnnyaku < Formula
   desc "Local English and Japanese live captions with translation for macOS"
   homepage "https://github.com/konnta0/konnnyaku"
-  url "https://github.com/konnta0/konnnyaku/releases/download/v0.1.1/konnnyaku-v0.1.1-aarch64-apple-darwin.tar.gz"
-  sha256 "9cb5516eefabc68e41d9f9194cd2d516237649f83caabc86f446afdfad09bf92"
+  url "https://github.com/konnta0/konnnyaku/releases/download/v0.1.2/konnnyaku-v0.1.2-aarch64-apple-darwin.tar.gz"
+  sha256 "0a1ed3e01ade2f3e365034ac0be916a4f05d50f9ead2605b3510fa2fe8a7479a"
   license "MIT"
 
   depends_on arch: :arm64
